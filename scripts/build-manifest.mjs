@@ -305,7 +305,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-flowers-landing",
-  name: { ar: "مجموعة الورد", en: "Flowers" },
+  name: { ar: "مجموعة الورد", en: "Saji Flowers" },
   description: {
     ar: "صفحتا هبوط لمتاجر الورد. ورد تعرض الباقة ومصمم الباقة وبطاقة الإهداء ومواعيد التوصيل ومعاني الورد، وباقة تختصر الطريق إلى التصميم والتوصيل والآراء.",
     en: "Two landing pages for florists. Ward shows the bouquet, a bouquet builder, the gift card, delivery slots and flower meanings. Baqa goes straight to the builder, delivery and reviews.",
