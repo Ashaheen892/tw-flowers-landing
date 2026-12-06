@@ -1,0 +1,5086 @@
+{
+  "id": "0fb7c984-568a-46e1-9793-aef1ab2dc454",
+  "components": [
+    {
+      "title": "رأس الورد",
+      "icon": "sicon-store",
+      "name": "bloom-bar",
+      "props": {
+        "min-height": "92px"
+      },
+      "fields": [
+        {
+          "id": "bars",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 5,
+          "item_label": "شريط",
+          "fields": [
+            {
+              "id": "bars.text",
+              "type": "string",
+              "format": "text",
+              "label": "نص الشريط",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 140,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "bars.media",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "بجانب النص",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "اختر أيقونة من مكتبة سلة أو صورة صغيرة لمنتج أو شعار.",
+              "options": [
+                {
+                  "label": "بدون",
+                  "value": "none",
+                  "key": "606cc35e-49ed-46a4-994a-004537a83527"
+                },
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                },
+                {
+                  "label": "صورة مصغرة",
+                  "value": "image",
+                  "key": "ddf63246-edf4-4a77-b008-23cd595679c9"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "value": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ]
+            },
+            {
+              "id": "bars.icon",
+              "type": "string",
+              "format": "icon",
+              "label": "الأيقونة",
+              "icon": "sicon-star2",
+              "required": false,
+              "value": "sicon-megaphone"
+            },
+            {
+              "id": "bars.image",
+              "type": "string",
+              "format": "image",
+              "label": "الصورة المصغرة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 120×120 بكسل، مربعة. تُقص على شكل بتلة مائلة. تظهر بحجم ٣٠×٣٠ بكسل.",
+              "value": ""
+            },
+            {
+              "id": "bars.motion",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "حركة الشريط",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "المتحرك يمرّ الجملة باستمرار في الاتجاه المختار ويتوقف عند مرور المؤشر. الثابت يُبقيها في الوسط.",
+              "options": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                },
+                {
+                  "label": "متحرك لليسار ←",
+                  "value": "left",
+                  "key": "725c1f2c-65d0-4922-9fb0-ca2f651003a9"
+                },
+                {
+                  "label": "ثابت",
+                  "value": "still",
+                  "key": "a2c11df6-8715-4ef1-bd17-6f5f8a0609ae"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "value": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ]
+            },
+            {
+              "id": "bars.link",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الشريط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "اختياري. يفتح عند الضغط على الشريط.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            },
+            {
+              "id": "bars.bg",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "خلفية هذا الشريط",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": "اتركه فارغاً ليأخذ لون الشريط العام.",
+              "value": ""
+            },
+            {
+              "id": "bars.ink",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "كتابة هذا الشريط",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": "اتركه فارغاً ليأخذ لون الكتابة العام.",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "bars.text": {
+                "ar": "توصيل في نفس اليوم داخل المدينة",
+                "en": "Same-day delivery in the city"
+              },
+              "bars.media": [
+                {
+                  "label": "صورة مصغرة",
+                  "value": "image",
+                  "key": "ddf63246-edf4-4a77-b008-23cd595679c9"
+                }
+              ],
+              "bars.icon": "sicon-megaphone",
+              "bars.image": "https://images.pexels.com/photos/30891127/pexels-photo-30891127.jpeg?auto=compress&cs=tinysrgb&w=200",
+              "bars.motion": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            },
+            {
+              "bars.text": {
+                "ar": "بطاقة إهداء مكتوبة بخط اليد مجاناً",
+                "en": "A free handwritten gift card"
+              },
+              "bars.media": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "bars.icon": "sicon-star",
+              "bars.image": "",
+              "bars.motion": [
+                {
+                  "label": "ثابت",
+                  "value": "still",
+                  "key": "a2c11df6-8715-4ef1-bd17-6f5f8a0609ae"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            },
+            {
+              "bars.text": {
+                "ar": "ورد يصل من المزرعة خلال ٤٨ ساعة",
+                "en": "Flowers from the farm within 48 hours"
+              },
+              "bars.media": [
+                {
+                  "label": "أيقونة",
+                  "value": "icon",
+                  "key": "8cf9b2f5-14bb-4fbd-8c17-bcc96d0020be"
+                }
+              ],
+              "bars.icon": "sicon-shipping-fast",
+              "bars.image": "",
+              "bars.motion": [
+                {
+                  "label": "متحرك لليمين →",
+                  "value": "right",
+                  "key": "a4e2c1d3-756a-4b69-96f3-0ef17329e8db"
+                }
+              ],
+              "bars.link": "",
+              "bars.bg": "",
+              "bars.ink": ""
+            }
+          ]
+        },
+        {
+          "id": "bars_layout",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "عرض الأشرطة",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "كل شريط في سطر يعرض الأشرطة فوق بعضها. شريط واحد يتبدل يعرض شريطاً كل ٤ ثوانٍ ويتوقف عند مرور المؤشر.",
+          "options": [
+            {
+              "label": "كل شريط في سطر",
+              "value": "stack",
+              "key": "ace19321-3146-4dbd-9efb-99d5ded557a7"
+            },
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ],
+          "value": [
+            {
+              "label": "شريط واحد يتبدل",
+              "value": "rotate",
+              "key": "10e7ce55-5907-4616-ad26-91328bce94d3"
+            }
+          ]
+        },
+        {
+          "id": "announce_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون المتجر الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_bg_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "hd-announce",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "logo",
+          "type": "string",
+          "format": "image",
+          "label": "شعار",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل.",
+          "value": ""
+        },
+        {
+          "id": "logo_dark",
+          "type": "string",
+          "format": "image",
+          "label": "شعار للوضع الداكن",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "brand",
+          "type": "string",
+          "format": "text",
+          "label": "اسم المتجر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "ورد",
+            "en": "Ward"
+          }
+        },
+        {
+          "id": "mark",
+          "type": "string",
+          "format": "text",
+          "label": "سطر صغير تحت الاسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "باقات تُقال بها الكلمات",
+            "en": "bouquets that say it"
+          }
+        },
+        {
+          "id": "home_url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الشعار",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": "#"
+        },
+        {
+          "id": "hd-brand",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "links",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "links.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "الباقات",
+                "en": "Bouquets"
+              }
+            },
+            {
+              "id": "links.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#builder"
+            }
+          ],
+          "value": [
+            {
+              "links.label": {
+                "ar": "الباقات",
+                "en": "Bouquets"
+              },
+              "links.url": "#builder"
+            },
+            {
+              "links.label": {
+                "ar": "البطاقة",
+                "en": "Card"
+              },
+              "links.url": "#card"
+            },
+            {
+              "links.label": {
+                "ar": "التوصيل",
+                "en": "Delivery"
+              },
+              "links.url": "#delivery"
+            },
+            {
+              "links.label": {
+                "ar": "المعاني",
+                "en": "Meanings"
+              },
+              "links.url": "#meaning"
+            }
+          ]
+        },
+        {
+          "id": "hd-links",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "use_kit_font",
+          "type": "boolean",
+          "format": "switch",
+          "label": "خط المجموعة",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط رُوُدو للعناوين وألكسندريا للنص.",
+          "value": false,
+          "selected": false
+        },
+        {
+          "id": "sticky",
+          "type": "boolean",
+          "format": "switch",
+          "label": "تثبيت الرأس عند التمرير",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى الشعار ظاهراً أثناء نزول الزائر.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "show_mode_toggle",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر الفاتح والداكن",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "أيقونة في الرأس تتبدل بين القمر والشمس، وتبدّل الأقسام المضبوطة على حسب الصفحة، وتتذكر اختيار الزائر.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "default_mode",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الصفحة عند الفتح",
+          "icon": "sicon-list",
+          "required": false,
+          "description": null,
+          "options": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            },
+            {
+              "label": "داكن",
+              "value": "dark",
+              "key": "4b533f60-8db9-439f-9d02-d4bad156f45e"
+            },
+            {
+              "label": "حسب جهاز الزائر",
+              "value": "system",
+              "key": "b49f74bd-4d90-4b08-9e6b-ca45c2582642"
+            }
+          ],
+          "selected": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            }
+          ],
+          "value": [
+            {
+              "label": "فاتح",
+              "value": "light",
+              "key": "246977be-8ccd-469f-b5fa-476cb7261e09"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "a3942a1e-3589-4c35-a656-573c90fb693d",
+      "image": ""
+    },
+    {
+      "title": "واجهة الباقة",
+      "icon": "sicon-image",
+      "name": "bloom-hero",
+      "props": {
+        "min-height": "620px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "باقة الأسبوع",
+            "en": "Bouquet of the week"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "قل ما في قلبك",
+            "en": "Say what you feel"
+          }
+        },
+        {
+          "id": "title_accent",
+          "type": "string",
+          "format": "text",
+          "label": "السطر الملون",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "بباقة لا تُنسى",
+            "en": "with a bouquet they keep"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "ورد جوري وبيوني منسّق يدوياً في نفس يوم التوصيل، مع بطاقة تكتبها أنت ونكتبها بخط اليد.",
+            "en": "Garden roses and peonies arranged by hand on delivery day, with a card you write and we hand letter."
+          }
+        },
+        {
+          "id": "chips",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 4,
+          "item_label": "ميزة",
+          "fields": [
+            {
+              "id": "chips.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "chips.label": {
+                "ar": "ورد طبيعي ١٠٠٪",
+                "en": "100% fresh flowers"
+              }
+            },
+            {
+              "chips.label": {
+                "ar": "بطاقة مجانية",
+                "en": "Free card"
+              }
+            },
+            {
+              "chips.label": {
+                "ar": "يدوم ٧ أيام",
+                "en": "Lasts 7 days"
+              }
+            }
+          ]
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "الصورة الكبيرة",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 1000×1250 بكسل (طولية). تُقص على شكل قوس.",
+          "value": "https://images.pexels.com/photos/30891127/pexels-photo-30891127.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        },
+        {
+          "id": "image2",
+          "type": "string",
+          "format": "image",
+          "label": "الصورة الدائرية الصغيرة",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 500×500 بكسل (مربعة). تُقص دائرية. اتركها فارغة لإخفائها.",
+          "value": "https://images.pexels.com/photos/18915368/pexels-photo-18915368.jpeg?auto=compress&cs=tinysrgb&w=500"
+        },
+        {
+          "id": "price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر (رقم)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "259"
+        },
+        {
+          "id": "old_price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر قبل الخصم (اختياري)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "320"
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلب الباقة",
+            "en": "Order the bouquet"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "delivery",
+          "type": "string",
+          "format": "text",
+          "label": "سطر التوصيل",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلب قبل ٢ ظهراً ويصل اليوم",
+            "en": "Order before 2 pm for today"
+          }
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "bbd81538-366a-414c-b1e4-548cfe38fcb2",
+      "image": ""
+    },
+    {
+      "title": "صمّم باقتك",
+      "icon": "sicon-list",
+      "name": "bouquet-builder",
+      "props": {
+        "min-height": "600px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "بثلاث خطوات",
+            "en": "In three steps"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "صمّم باقتك بنفسك",
+            "en": "Build your own bouquet"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اختر الحجم ولون التغليف والإضافات، ويتغير السعر أمامك.",
+            "en": "Pick the size, the wrap and the extras, and watch the price update."
+          }
+        },
+        {
+          "id": "sizes",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 5,
+          "item_label": "حجم",
+          "fields": [
+            {
+              "id": "sizes.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "sizes.stems",
+              "type": "string",
+              "format": "text",
+              "label": "عدد الوردات",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "sizes.price",
+              "type": "string",
+              "format": "text",
+              "label": "السعر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "0"
+            },
+            {
+              "id": "sizes.image",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الحجم",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 700×700 بكسل (مربعة). تُقص دائرية.",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "sizes.name": {
+                "ar": "صغيرة",
+                "en": "Small"
+              },
+              "sizes.stems": {
+                "ar": "١٢ وردة",
+                "en": "12 stems"
+              },
+              "sizes.price": "159",
+              "sizes.image": "https://images.pexels.com/photos/27910541/pexels-photo-27910541.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "sizes.name": {
+                "ar": "وسط",
+                "en": "Medium"
+              },
+              "sizes.stems": {
+                "ar": "٢٤ وردة",
+                "en": "24 stems"
+              },
+              "sizes.price": "259",
+              "sizes.image": "https://images.pexels.com/photos/17057594/pexels-photo-17057594.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "sizes.name": {
+                "ar": "كبيرة",
+                "en": "Large"
+              },
+              "sizes.stems": {
+                "ar": "٤٠ وردة",
+                "en": "40 stems"
+              },
+              "sizes.price": "389",
+              "sizes.image": "https://images.pexels.com/photos/32397349/pexels-photo-32397349.jpeg?auto=compress&cs=tinysrgb&w=700"
+            }
+          ]
+        },
+        {
+          "id": "wraps",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "لون تغليف",
+          "fields": [
+            {
+              "id": "wraps.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "wraps.color",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "اللون",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": null,
+              "value": "#f3c5d1"
+            }
+          ],
+          "value": [
+            {
+              "wraps.name": {
+                "ar": "وردي",
+                "en": "Blush"
+              },
+              "wraps.color": "#f3c5d1"
+            },
+            {
+              "wraps.name": {
+                "ar": "كريمي",
+                "en": "Cream"
+              },
+              "wraps.color": "#efe3cf"
+            },
+            {
+              "wraps.name": {
+                "ar": "أخضر",
+                "en": "Sage"
+              },
+              "wraps.color": "#c9dccf"
+            },
+            {
+              "wraps.name": {
+                "ar": "أسود",
+                "en": "Black"
+              },
+              "wraps.color": "#2b2b2b"
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "إضافة",
+          "fields": [
+            {
+              "id": "extras.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 40,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "extras.price",
+              "type": "string",
+              "format": "text",
+              "label": "السعر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "0"
+            }
+          ],
+          "value": [
+            {
+              "extras.name": {
+                "ar": "مزهرية زجاجية",
+                "en": "Glass vase"
+              },
+              "extras.price": "45"
+            },
+            {
+              "extras.name": {
+                "ar": "علبة شوكولاتة",
+                "en": "Box of chocolates"
+              },
+              "extras.price": "60"
+            },
+            {
+              "extras.name": {
+                "ar": "بالون مكتوب",
+                "en": "Printed balloon"
+              },
+              "extras.price": "30"
+            }
+          ]
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أضف للسلة",
+            "en": "Add to cart"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "191d419a-a186-4cb5-a690-4bc97122d72f",
+      "image": ""
+    },
+    {
+      "title": "بطاقة الإهداء",
+      "icon": "sicon-star",
+      "name": "card-note",
+      "props": {
+        "min-height": "520px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "بطاقة الإهداء",
+            "en": "The gift card"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اكتب كلمتك ونحن نكتبها بخط اليد",
+            "en": "Write your words, we hand letter them"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "جرّب النص هنا وشاهد شكل البطاقة قبل أن تطلب.",
+            "en": "Try your message here and see the card before you order."
+          }
+        },
+        {
+          "id": "sample",
+          "type": "string",
+          "format": "textarea",
+          "label": "نص تجريبي يظهر في البطاقة",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "كل عام وأنت أجمل ما في أيامي.",
+            "en": "Every year you are the best part of my days."
+          }
+        },
+        {
+          "id": "max_chars",
+          "type": "string",
+          "format": "text",
+          "label": "أقصى عدد حروف",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "180"
+        },
+        {
+          "id": "to_hint",
+          "type": "string",
+          "format": "text",
+          "label": "اسم تجريبي للمُهدى إليه",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "نورة",
+            "en": "Noura"
+          }
+        },
+        {
+          "id": "from_hint",
+          "type": "string",
+          "format": "text",
+          "label": "اسم تجريبي للمرسل",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أحمد",
+            "en": "Ahmed"
+          }
+        },
+        {
+          "id": "looks",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 5,
+          "item_label": "شكل بطاقة",
+          "fields": [
+            {
+              "id": "looks.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "looks.bg",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "الخلفية",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": null,
+              "value": "#ffffff"
+            },
+            {
+              "id": "looks.ink",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "لون الكتابة",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": null,
+              "value": "#2b1d22"
+            }
+          ],
+          "value": [
+            {
+              "looks.name": {
+                "ar": "أبيض",
+                "en": "White"
+              },
+              "looks.bg": "#ffffff",
+              "looks.ink": "#2b1d22"
+            },
+            {
+              "looks.name": {
+                "ar": "وردي",
+                "en": "Blush"
+              },
+              "looks.bg": "#fbe3ea",
+              "looks.ink": "#8a2346"
+            },
+            {
+              "looks.name": {
+                "ar": "أخضر داكن",
+                "en": "Forest"
+              },
+              "looks.bg": "#2f5d4e",
+              "looks.ink": "#f6efe4"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "8f1d0229-dfa9-46fe-bfb8-f784f575c8d9",
+      "image": ""
+    },
+    {
+      "title": "موعد التوصيل",
+      "icon": "sicon-shipping-fast",
+      "name": "delivery-slot",
+      "props": {
+        "min-height": "460px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "التوصيل",
+            "en": "Delivery"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اختر يوم ووقت الوصول",
+            "en": "Pick the day and time"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "الفترات التي انتهى وقت طلبها اليوم تظهر مشطوبة تلقائياً.",
+            "en": "Slots past today's order time are crossed out automatically."
+          }
+        },
+        {
+          "id": "days",
+          "type": "string",
+          "format": "text",
+          "label": "عدد الأيام المعروضة (٢ إلى ٧)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "5"
+        },
+        {
+          "id": "slots",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 8,
+          "item_label": "فترة",
+          "fields": [
+            {
+              "id": "slots.label",
+              "type": "string",
+              "format": "text",
+              "label": "الفترة",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 40,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "slots.order_by",
+              "type": "string",
+              "format": "text",
+              "label": "آخر ساعة للطلب اليوم (٠ إلى ٢٤)",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": "إذا تجاوزت الساعة هذا الرقم تُغلق الفترة لليوم فقط.",
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "12"
+            },
+            {
+              "id": "slots.fee",
+              "type": "string",
+              "format": "text",
+              "label": "الرسوم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "slots.label": {
+                "ar": "صباحاً ١٠ – ١",
+                "en": "Morning 10 – 1"
+              },
+              "slots.order_by": "8",
+              "slots.fee": {
+                "ar": "مجاني",
+                "en": "Free"
+              }
+            },
+            {
+              "slots.label": {
+                "ar": "عصراً ٢ – ٦",
+                "en": "Afternoon 2 – 6"
+              },
+              "slots.order_by": "13",
+              "slots.fee": {
+                "ar": "مجاني",
+                "en": "Free"
+              }
+            },
+            {
+              "slots.label": {
+                "ar": "مساءً ٧ – ١١",
+                "en": "Evening 7 – 11"
+              },
+              "slots.order_by": "17",
+              "slots.fee": {
+                "ar": "٢٠ ر.س",
+                "en": "SAR 20"
+              }
+            },
+            {
+              "slots.label": {
+                "ar": "موعد محدد",
+                "en": "Exact time"
+              },
+              "slots.order_by": "15",
+              "slots.fee": {
+                "ar": "٣٥ ر.س",
+                "en": "SAR 35"
+              }
+            }
+          ]
+        },
+        {
+          "id": "pick_hint",
+          "type": "string",
+          "format": "text",
+          "label": "النص قبل اختيار الفترة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اختر فترة لتظهر هنا",
+            "en": "Pick a slot to see it here"
+          }
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أكمل الطلب",
+            "en": "Continue"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "730ae058-c00a-49f8-8e25-64a34fc93e33",
+      "image": ""
+    },
+    {
+      "title": "معاني الورد",
+      "icon": "sicon-star2",
+      "name": "meaning-guide",
+      "props": {
+        "min-height": "520px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "لكل مناسبة وردة",
+            "en": "A flower for each moment"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "ماذا تقول الوردة؟",
+            "en": "What does the flower say?"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 8,
+          "item_label": "مناسبة",
+          "fields": [
+            {
+              "id": "items.occasion",
+              "type": "string",
+              "format": "text",
+              "label": "المناسبة",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.flower",
+              "type": "string",
+              "format": "text",
+              "label": "الوردة",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 40,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.meaning",
+              "type": "string",
+              "format": "textarea",
+              "label": "المعنى",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.color",
+              "type": "string",
+              "format": "color",
+              "inputType": "color",
+              "label": "لون النقطة",
+              "icon": "sicon-format-fill",
+              "required": false,
+              "description": null,
+              "value": "#c2456b"
+            },
+            {
+              "id": "items.image",
+              "type": "string",
+              "format": "image",
+              "label": "الصورة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 600×600 بكسل (مربعة).",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.occasion": {
+                "ar": "حب",
+                "en": "Love"
+              },
+              "items.flower": {
+                "ar": "الجوري الأحمر",
+                "en": "Red roses"
+              },
+              "items.meaning": {
+                "ar": "أوضح طريقة لتقول أحبك بدون كلمات.",
+                "en": "The plainest way to say I love you without words."
+              },
+              "items.color": "#c2456b",
+              "items.image": "https://images.pexels.com/photos/20230082/pexels-photo-20230082.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.occasion": {
+                "ar": "مولود جديد",
+                "en": "New baby"
+              },
+              "items.flower": {
+                "ar": "البيوني الوردي",
+                "en": "Pink peonies"
+              },
+              "items.meaning": {
+                "ar": "فرح وبداية ناعمة وحظ سعيد للبيت.",
+                "en": "Joy, a soft beginning and good luck for the home."
+              },
+              "items.color": "#e58fa8",
+              "items.image": "https://images.pexels.com/photos/33955699/pexels-photo-33955699.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.occasion": {
+                "ar": "اعتذار",
+                "en": "Sorry"
+              },
+              "items.flower": {
+                "ar": "الأقحوان الأبيض",
+                "en": "White daisies"
+              },
+              "items.meaning": {
+                "ar": "صفاء ونية صادقة لبداية جديدة.",
+                "en": "A clean slate and an honest wish to start again."
+              },
+              "items.color": "#8aa69a",
+              "items.image": "https://images.pexels.com/photos/36774060/pexels-photo-36774060.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.occasion": {
+                "ar": "ذكرى",
+                "en": "Keepsake"
+              },
+              "items.flower": {
+                "ar": "الورد المجفف",
+                "en": "Dried flowers"
+              },
+              "items.meaning": {
+                "ar": "ذكرى تبقى على الرف شهوراً بعد المناسبة.",
+                "en": "A memory that stays on the shelf for months."
+              },
+              "items.color": "#b0855a",
+              "items.image": "https://images.pexels.com/photos/15575099/pexels-photo-15575099.jpeg?auto=compress&cs=tinysrgb&w=700"
+            }
+          ]
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلبها الآن",
+            "en": "Order it now"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "81292105-ef58-41d2-a247-b49e76551a6e",
+      "image": ""
+    },
+    {
+      "title": "عمر الباقة",
+      "icon": "sicon-list",
+      "name": "vase-life",
+      "props": {
+        "min-height": "440px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "العناية",
+            "en": "Care"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "خمس خطوات تطيل عمر باقتك",
+            "en": "Five steps for a longer vase life"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "steps",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6,
+          "item_label": "خطوة",
+          "fields": [
+            {
+              "id": "steps.day",
+              "type": "string",
+              "format": "text",
+              "label": "اليوم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "steps.title",
+              "type": "string",
+              "format": "text",
+              "label": "العنوان",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "steps.text",
+              "type": "string",
+              "format": "textarea",
+              "label": "النص",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "steps.day": {
+                "ar": "اليوم ١",
+                "en": "Day 1"
+              },
+              "steps.title": {
+                "ar": "قص الساق مائلاً",
+                "en": "Cut the stems at an angle"
+              },
+              "steps.text": {
+                "ar": "سنتيمتر واحد بمقص نظيف قبل وضعها في الماء.",
+                "en": "One centimetre with clean scissors before the water."
+              }
+            },
+            {
+              "steps.day": {
+                "ar": "اليوم ١",
+                "en": "Day 1"
+              },
+              "steps.title": {
+                "ar": "أضف الغذاء",
+                "en": "Add the food sachet"
+              },
+              "steps.text": {
+                "ar": "الكيس المرفق يذوب في نصف لتر ماء بارد.",
+                "en": "The sachet dissolves in half a litre of cool water."
+              }
+            },
+            {
+              "steps.day": {
+                "ar": "اليوم ٣",
+                "en": "Day 3"
+              },
+              "steps.title": {
+                "ar": "غيّر الماء",
+                "en": "Change the water"
+              },
+              "steps.text": {
+                "ar": "كل يومين مع غسل المزهرية.",
+                "en": "Every two days, rinsing the vase."
+              }
+            },
+            {
+              "steps.day": {
+                "ar": "اليوم ٥",
+                "en": "Day 5"
+              },
+              "steps.title": {
+                "ar": "أبعدها عن الشمس",
+                "en": "Keep out of the sun"
+              },
+              "steps.text": {
+                "ar": "ومن المكيف المباشر والفواكه.",
+                "en": "And away from the AC vent and fruit."
+              }
+            },
+            {
+              "steps.day": {
+                "ar": "اليوم ٧",
+                "en": "Day 7"
+              },
+              "steps.title": {
+                "ar": "جففها للذكرى",
+                "en": "Dry them to keep"
+              },
+              "steps.text": {
+                "ar": "علّقها مقلوبة أسبوعين في مكان مظلم.",
+                "en": "Hang them upside down for two weeks somewhere dark."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fresh_days",
+          "type": "string",
+          "format": "text",
+          "label": "رقم الأيام في الأسفل",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "7"
+        },
+        {
+          "id": "fresh_label",
+          "type": "string",
+          "format": "text",
+          "label": "النص بجانب الرقم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أيام نضارة مضمونة، وإلا نبدّل الباقة",
+            "en": "days of freshness, or we replace it"
+          }
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "a00378e3-b16b-44b1-b4b2-5be91112b862",
+      "image": ""
+    },
+    {
+      "title": "صور الباقات من العملاء",
+      "icon": "sicon-chat",
+      "name": "bloom-reviews",
+      "props": {
+        "min-height": "520px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "وصلت هكذا",
+            "en": "How they arrived"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "صور أرسلها عملاؤنا",
+            "en": "Photos from our customers"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "",
+            "en": ""
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "رأي",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 40,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.city",
+              "type": "string",
+              "format": "text",
+              "label": "المدينة",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.text",
+              "type": "string",
+              "format": "textarea",
+              "label": "الرأي",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.stars",
+              "type": "string",
+              "format": "text",
+              "label": "النجوم (١ إلى ٥)",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": "5"
+            },
+            {
+              "id": "items.image",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الباقة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 800×600 بكسل. اختيارية.",
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "سارة",
+                "en": "Sara"
+              },
+              "items.city": {
+                "ar": "الرياض",
+                "en": "Riyadh"
+              },
+              "items.text": {
+                "ar": "وصلت قبل الموعد بنصف ساعة، والبطاقة بخط جميل جداً.",
+                "en": "It came half an hour early and the card was beautifully written."
+              },
+              "items.stars": "5",
+              "items.image": "https://images.pexels.com/photos/18915368/pexels-photo-18915368.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "فهد",
+                "en": "Fahad"
+              },
+              "items.city": {
+                "ar": "جدة",
+                "en": "Jeddah"
+              },
+              "items.text": {
+                "ar": "طلبتها لأمي وبقيت عشرة أيام.",
+                "en": "I ordered it for my mother and it lasted ten days."
+              },
+              "items.stars": "5",
+              "items.image": ""
+            },
+            {
+              "items.name": {
+                "ar": "ريم",
+                "en": "Reem"
+              },
+              "items.city": {
+                "ar": "الخبر",
+                "en": "Khobar"
+              },
+              "items.text": {
+                "ar": "الباقة أكبر من الصورة، والتغليف أنيق.",
+                "en": "Bigger than the photo, and the wrap is elegant."
+              },
+              "items.stars": "5",
+              "items.image": "https://images.pexels.com/photos/13983751/pexels-photo-13983751.jpeg?auto=compress&cs=tinysrgb&w=700"
+            },
+            {
+              "items.name": {
+                "ar": "خالد",
+                "en": "Khalid"
+              },
+              "items.city": {
+                "ar": "الدمام",
+                "en": "Dammam"
+              },
+              "items.text": {
+                "ar": "اخترت موعد مساء ووصلت بالدقيقة.",
+                "en": "I chose an evening slot and it arrived to the minute."
+              },
+              "items.stars": "4",
+              "items.image": ""
+            },
+            {
+              "items.name": {
+                "ar": "لمى",
+                "en": "Lama"
+              },
+              "items.city": {
+                "ar": "مكة",
+                "en": "Makkah"
+              },
+              "items.text": {
+                "ar": "جففت الورد بعد أسبوع وما زال على الرف.",
+                "en": "I dried them after a week and they are still on the shelf."
+              },
+              "items.stars": "5",
+              "items.image": "https://images.pexels.com/photos/39327426/pexels-photo-39327426.jpeg?auto=compress&cs=tinysrgb&w=700"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "f3c6b482-cb04-4788-9c06-f049cc81af75",
+      "image": ""
+    },
+    {
+      "title": "قصص الورد (ريلز)",
+      "icon": "sicon-image",
+      "name": "bloom-reels",
+      "props": {
+        "min-height": "560px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "خلف الكواليس",
+            "en": "Behind the scenes"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "شاهد كيف نجهّز باقتك",
+            "en": "Watch us make your bouquet"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اضغط على الدائرة لتشاهد القصة.",
+            "en": "Tap a circle to watch the story."
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "مقطع",
+          "fields": [
+            {
+              "id": "items.video",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الفيديو",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط ملف MP4 أو يوتيوب أو فيميو. يعمل بلا صوت، والصورة تظهر قبل تحميله. الأفضل مقطع طولي ٩:١٦.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            },
+            {
+              "id": "items.poster",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الغلاف",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 720×1280 بكسل (طولية).",
+              "value": ""
+            },
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "العنوان",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 50,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.detail",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 70,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.button",
+              "type": "string",
+              "format": "text",
+              "label": "نص الزر",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 30,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الزر",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.video": "https://videos.pexels.com/video-files/4269186/4269186-sd_506_960_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4269186/pexels-photo-4269186.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "التنسيق",
+                "en": "Arranging"
+              },
+              "items.detail": {
+                "ar": "كل صباح · ورد طازج",
+                "en": "Every morning · fresh stems"
+              },
+              "items.button": {
+                "ar": "اطلب الباقة",
+                "en": "Order the bouquet"
+              },
+              "items.url": "#builder"
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/4272377/4272377-sd_506_960_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4272377/pexels-photo-4272377.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "اختيار الورد",
+                "en": "Picking blooms"
+              },
+              "items.detail": {
+                "ar": "من المزرعة إلى المحل",
+                "en": "From farm to shop"
+              },
+              "items.button": {
+                "ar": "صمّم باقتك",
+                "en": "Build yours"
+              },
+              "items.url": "#builder"
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/4621363/4621363-sd_534_960_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/4621363/pexels-photo-4621363.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "التغليف",
+                "en": "Wrapping"
+              },
+              "items.detail": {
+                "ar": "ورق وشريط بلونك",
+                "en": "Paper and ribbon in your colour"
+              },
+              "items.button": {
+                "ar": "",
+                "en": ""
+              },
+              "items.url": ""
+            },
+            {
+              "items.video": "https://videos.pexels.com/video-files/5404960/5404960-sd_360_640_25fps.mp4",
+              "items.poster": "https://images.pexels.com/videos/5404960/pexels-photo-5404960.jpeg?auto=compress&cs=tinysrgb&w=600",
+              "items.name": {
+                "ar": "التسليم",
+                "en": "Delivery"
+              },
+              "items.detail": {
+                "ar": "لحظة الوصول",
+                "en": "The moment it arrives"
+              },
+              "items.button": {
+                "ar": "اختر الموعد",
+                "en": "Pick a slot"
+              },
+              "items.url": "#delivery"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "d589540a-de82-4a88-b2e5-625e98e0ce7c",
+      "image": ""
+    },
+    {
+      "title": "أسئلة الورد",
+      "icon": "sicon-help",
+      "name": "bloom-faq",
+      "props": {
+        "min-height": "420px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أسئلة",
+            "en": "Questions"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "قبل أن تطلب",
+            "en": "Before you order"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "لم تجد جوابك؟ راسلنا ونرد خلال دقائق.",
+            "en": "Not here? Message us and we reply in minutes."
+          }
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "راسلنا",
+            "en": "Message us"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": "#contact"
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "سؤال",
+          "fields": [
+            {
+              "id": "items.q",
+              "type": "string",
+              "format": "text",
+              "label": "السؤال",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 160,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            },
+            {
+              "id": "items.a",
+              "type": "string",
+              "format": "textarea",
+              "label": "الجواب",
+              "icon": "sicon-paragraph",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 800,
+              "value": {
+                "ar": "",
+                "en": ""
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.q": {
+                "ar": "هل يمكن إخفاء اسم المرسل؟",
+                "en": "Can the sender stay anonymous?"
+              },
+              "items.a": {
+                "ar": "نعم، اترك خانة المرسل فارغة ولن يظهر الاسم في البطاقة أو الفاتورة.",
+                "en": "Yes, leave the sender empty and no name appears on the card or invoice."
+              }
+            },
+            {
+              "items.q": {
+                "ar": "ماذا لو لم يكن المستلم موجوداً؟",
+                "en": "What if the recipient is out?"
+              },
+              "items.a": {
+                "ar": "نتصل به قبل الوصول، وإن تعذر نعيد التوصيل مجاناً في نفس اليوم.",
+                "en": "We call before arriving, and if needed redeliver free the same day."
+              }
+            },
+            {
+              "items.q": {
+                "ar": "هل الورد طبيعي؟",
+                "en": "Are the flowers fresh?"
+              },
+              "items.a": {
+                "ar": "كل الورد طبيعي ويصل من المزارع خلال ٤٨ ساعة من القطف.",
+                "en": "All fresh, arriving from the farm within 48 hours of cutting."
+              }
+            },
+            {
+              "items.q": {
+                "ar": "هل أستطيع إرفاق صورة ببطاقة الإهداء؟",
+                "en": "Can I add a photo to the card?"
+              },
+              "items.a": {
+                "ar": "نعم، أرسلها على واتساب ونطبعها على ظهر البطاقة.",
+                "en": "Yes, send it on WhatsApp and we print it on the back of the card."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "e10c9088-6d8a-47f7-bf13-205ad13327a7",
+      "image": ""
+    },
+    {
+      "title": "أرقام الورد (إحصائيات)",
+      "icon": "sicon-star",
+      "name": "petal-figures",
+      "props": {
+        "min-height": "280px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "بالأرقام",
+            "en": "In numbers"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "باقات وصلت وابتسامات بدأت",
+            "en": "Bouquets delivered, smiles started"
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6,
+          "item_label": "رقم",
+          "fields": [
+            {
+              "id": "items.value",
+              "type": "string",
+              "format": "text",
+              "label": "الرقم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "١٠٠٠",
+                "en": "1,000"
+              }
+            },
+            {
+              "id": "items.label",
+              "type": "string",
+              "format": "text",
+              "label": "الوصف",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "عميل",
+                "en": "customers"
+              }
+            }
+          ],
+          "value": [
+            {
+              "items.value": {
+                "ar": "٣٢٠٠٠",
+                "en": "32,000"
+              },
+              "items.label": {
+                "ar": "باقة وصلت",
+                "en": "bouquets delivered"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "٩٦٪",
+                "en": "96%"
+              },
+              "items.label": {
+                "ar": "وصلت في موعدها",
+                "en": "arrived on time"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "٤٨",
+                "en": "48"
+              },
+              "items.label": {
+                "ar": "ساعة من المزرعة",
+                "en": "hours from the farm"
+              }
+            },
+            {
+              "items.value": {
+                "ar": "٧",
+                "en": "7"
+              },
+              "items.label": {
+                "ar": "أيام نضارة",
+                "en": "days fresh"
+              }
+            }
+          ]
+        },
+        {
+          "id": "count_up",
+          "type": "boolean",
+          "format": "switch",
+          "label": "عدّ الأرقام عند الظهور",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تبدأ الأرقام من الصفر وتعدّ حتى قيمتها أول مرة يظهر القسم.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "24f5114a-76c5-4974-9fba-d4ec4b73a559",
+      "image": ""
+    },
+    {
+      "title": "مزارع الورد (ماركات)",
+      "icon": "sicon-star2",
+      "name": "flower-farms",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "من أين يأتي",
+            "en": "Where it comes from"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مزارع نختار منها كل صباح",
+            "en": "Farms we pick from every morning"
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "علامة",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "الجوري",
+                "en": "Garden roses"
+              }
+            },
+            {
+              "id": "items.note",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "مزارع الطائف",
+                "en": "Taif farms"
+              }
+            },
+            {
+              "id": "items.logo",
+              "type": "string",
+              "format": "image",
+              "label": "الشعار أو الصورة",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 240×240 بكسل، أو شعار PNG بخلفية شفافة.",
+              "value": ""
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط (اختياري)",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "الجوري",
+                "en": "Garden roses"
+              },
+              "items.note": {
+                "ar": "مزارع الطائف",
+                "en": "Taif farms"
+              },
+              "items.logo": "https://images.pexels.com/photos/20230082/pexels-photo-20230082.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "البيوني",
+                "en": "Peonies"
+              },
+              "items.note": {
+                "ar": "الموسم الربيعي",
+                "en": "Spring season"
+              },
+              "items.logo": "https://images.pexels.com/photos/33955699/pexels-photo-33955699.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "الزهور البيضاء",
+                "en": "White blooms"
+              },
+              "items.note": {
+                "ar": "الأقحوان والليزيانثوس",
+                "en": "Daisies and lisianthus"
+              },
+              "items.logo": "https://images.pexels.com/photos/36774060/pexels-photo-36774060.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "المجفف",
+                "en": "Dried"
+              },
+              "items.note": {
+                "ar": "يدوم شهوراً",
+                "en": "Lasts months"
+              },
+              "items.logo": "https://images.pexels.com/photos/15575099/pexels-photo-15575099.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "المزهريات",
+                "en": "Vases"
+              },
+              "items.note": {
+                "ar": "زجاج يدوي",
+                "en": "Handmade glass"
+              },
+              "items.logo": "https://images.pexels.com/photos/12377479/pexels-photo-12377479.jpeg?auto=compress&cs=tinysrgb&w=700",
+              "items.url": ""
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "b4006262-f910-4d53-9459-ab917413242e",
+      "image": ""
+    },
+    {
+      "title": "شركاء الورد (شركاء النجاح)",
+      "icon": "sicon-store",
+      "name": "bloom-partners",
+      "props": {
+        "min-height": "280px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "شركاء النجاح",
+            "en": "Our partners"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "معنا في كل باقة",
+            "en": "With us in every bouquet"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "مزارع محلية وموردون ومنسّقو مناسبات نعمل معهم منذ سنوات.",
+            "en": "Local farms, suppliers and event planners we have worked with for years."
+          }
+        },
+        {
+          "id": "items",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 12,
+          "item_label": "شريك",
+          "fields": [
+            {
+              "id": "items.name",
+              "type": "string",
+              "format": "text",
+              "label": "اسم الشريك",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "مزارع الهدا",
+                "en": "Al Hada farms"
+              }
+            },
+            {
+              "id": "items.role",
+              "type": "string",
+              "format": "text",
+              "label": "دوره",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "الجوري",
+                "en": "Roses"
+              }
+            },
+            {
+              "id": "items.logo",
+              "type": "string",
+              "format": "image",
+              "label": "الشعار",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 320×160 بكسل، PNG بخلفية شفافة. بدونه يظهر الاسم.",
+              "value": ""
+            },
+            {
+              "id": "items.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط (اختياري)",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "items.name": {
+                "ar": "مزارع الهدا",
+                "en": "Al Hada farms"
+              },
+              "items.role": {
+                "ar": "الجوري",
+                "en": "Roses"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "دار المناسبات",
+                "en": "Events house"
+              },
+              "items.role": {
+                "ar": "التنسيق",
+                "en": "Styling"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "مطبعة الخط",
+                "en": "Calligraphy press"
+              },
+              "items.role": {
+                "ar": "البطاقات",
+                "en": "Cards"
+              },
+              "items.logo": "",
+              "items.url": ""
+            },
+            {
+              "items.name": {
+                "ar": "التوصيل المبرد",
+                "en": "Chilled courier"
+              },
+              "items.role": {
+                "ar": "الشحن",
+                "en": "Delivery"
+              },
+              "items.logo": "",
+              "items.url": ""
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "40e81dad-2469-4adf-a91d-ac8efda2633b",
+      "image": ""
+    },
+    {
+      "title": "اتصل بالمنسّقة (تواصل سريع)",
+      "icon": "sicon-chat",
+      "name": "florist-call",
+      "props": {
+        "min-height": "300px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تواصل سريع",
+            "en": "Quick contact"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تحتاج باقة لمناسبة كبيرة؟",
+            "en": "A bouquet for a big occasion?"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "للأعراس والمكاتب والطلبات بالجملة، أخبرنا بالتاريخ والميزانية ونرسل تصوراً خلال ساعة.",
+            "en": "For weddings, offices and bulk orders, send the date and budget and we send a proposal within an hour."
+          }
+        },
+        {
+          "id": "phone",
+          "type": "string",
+          "format": "text",
+          "label": "رقم الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر زر اتصال. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "01153958512"
+        },
+        {
+          "id": "phone_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اتصال",
+            "en": "Call"
+          }
+        },
+        {
+          "id": "phone_text",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر الاتصال",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اتصل بالمنسّقة",
+            "en": "Call the florist"
+          }
+        },
+        {
+          "id": "whatsapp",
+          "type": "string",
+          "format": "text",
+          "label": "رقم واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة الدولية بدون + أو مسافات.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "201153958512"
+        },
+        {
+          "id": "whatsapp_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "واتساب",
+            "en": "WhatsApp"
+          }
+        },
+        {
+          "id": "whatsapp_text",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "أرسل فكرتك",
+            "en": "Send your idea"
+          }
+        },
+        {
+          "id": "whatsapp_message",
+          "type": "string",
+          "format": "text",
+          "label": "رسالة واتساب الجاهزة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مرحباً، أريد باقة لمناسبة",
+            "en": "Hello, I need flowers for an occasion"
+          }
+        },
+        {
+          "id": "email",
+          "type": "string",
+          "format": "text",
+          "label": "البريد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر زر بريد. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "hello@saji-tech.com"
+        },
+        {
+          "id": "email_label",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان زر البريد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "البريد",
+            "en": "Email"
+          }
+        },
+        {
+          "id": "hours",
+          "type": "string",
+          "format": "text",
+          "label": "ساعات الرد",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "يومياً من ٩ صباحاً حتى ١١ مساءً",
+            "en": "Daily from 9 am to 11 pm"
+          }
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "3c55435f-fd03-442f-9863-ba79da18747c",
+      "image": ""
+    },
+    {
+      "title": "نافذة خصم الورد",
+      "icon": "sicon-star",
+      "name": "bloom-offer",
+      "props": {
+        "min-height": "320px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "هدية منّا",
+            "en": "A gift from us"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "خصم على أول باقة",
+            "en": "Off your first bouquet"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "استخدم الكود عند الدفع، ونضيف بطاقة إهداء مكتوبة بخط اليد مجاناً.",
+            "en": "Use the code at checkout and we add a free handwritten card."
+          }
+        },
+        {
+          "id": "percent",
+          "type": "string",
+          "format": "text",
+          "label": "الخصم بخط كبير",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 12,
+          "value": {
+            "ar": "١٥٪",
+            "en": "15%"
+          }
+        },
+        {
+          "id": "code",
+          "type": "string",
+          "format": "text",
+          "label": "كود الخصم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "يظهر مع زر نسخ. اتركه فارغاً لإخفائه.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "WARD15"
+        },
+        {
+          "id": "ends",
+          "type": "string",
+          "format": "text",
+          "label": "ينتهي في (اختياري)",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة 2026-12-31 23:59 . اتركه فارغاً لإخفاء العداد.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": ""
+        },
+        {
+          "id": "note",
+          "type": "string",
+          "format": "text",
+          "label": "سطر الشروط",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 120,
+          "value": {
+            "ar": "لأول طلب فقط، ولا يجمع مع عروض أخرى.",
+            "en": "First order only. Not combined with other offers."
+          }
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة (اختيارية)",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 800×800 بكسل.",
+          "value": "https://images.pexels.com/photos/18915368/pexels-photo-18915368.jpeg?auto=compress&cs=tinysrgb&w=500"
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلب الآن",
+            "en": "Order now"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": ""
+        },
+        {
+          "id": "of-popup",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "popup",
+          "type": "boolean",
+          "format": "switch",
+          "label": "إظهارها كنافذة منبثقة أيضاً",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تظهر مرة واحدة لكل زيارة بعد عدد الثواني أدناه، ويستطيع الزائر إغلاقها. لا تظهر داخل محرر سلة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "delay",
+          "type": "string",
+          "format": "text",
+          "label": "بعد كم ثانية تظهر النافذة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "8"
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "59091f68-9f2d-4788-963d-485dea9ebddf",
+      "image": ""
+    },
+    {
+      "title": "فوتر الورد",
+      "icon": "sicon-footer",
+      "name": "bloom-footer",
+      "props": {
+        "min-height": "300px"
+      },
+      "fields": [
+        {
+          "id": "announce",
+          "type": "string",
+          "format": "text",
+          "label": "الشريط الإعلاني",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": "يظهر فوق الفوتر. اتركه فارغاً لإخفاء الشريط.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "توصيل في نفس اليوم — بطاقة إهداء مجانية مع كل باقة",
+            "en": "Same-day delivery — a free card with every bouquet"
+          }
+        },
+        {
+          "id": "announce_mode",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "حركة الشريط",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "المتحرك يمرّ الجملة باستمرار. الثابت يُبقيها في الوسط.",
+          "options": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            },
+            {
+              "label": "ثابت",
+              "value": "still",
+              "key": "b980bf52-8073-4397-a16d-5466836b03c3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            }
+          ],
+          "value": [
+            {
+              "label": "متحرك",
+              "value": "move",
+              "key": "54bbbd70-6886-42bb-a106-8b9d5d826d7f"
+            }
+          ]
+        },
+        {
+          "id": "announce_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون المتجر الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الفاتح",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليأخذ لون الكتابة المقابل للون الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "announce_bg_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون المتجر الأساسي في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "announce_ink_dark",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "كتابة الشريط في الداكن",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": "اتركه فارغاً ليبقى لون الكتابة المقابل في الداكن.",
+          "value": ""
+        },
+        {
+          "id": "ft-announce",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "logo",
+          "type": "string",
+          "format": "image",
+          "label": "شعار",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "اتركه فارغاً ليظهر اسم المتجر. المقاس المقترح 280×80 بكسل.",
+          "value": ""
+        },
+        {
+          "id": "logo_dark",
+          "type": "string",
+          "format": "image",
+          "label": "شعار للوضع الداكن",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "يظهر عندما تكون الصفحة داكنة. بدونه يُستخدم الشعار الأساسي.",
+          "value": ""
+        },
+        {
+          "id": "brand",
+          "type": "string",
+          "format": "text",
+          "label": "اسم المتجر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "ورد",
+            "en": "Ward"
+          }
+        },
+        {
+          "id": "mark",
+          "type": "string",
+          "format": "text",
+          "label": "سطر صغير تحت الاسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "باقات تُقال بها الكلمات",
+            "en": "bouquets that say it"
+          }
+        },
+        {
+          "id": "about",
+          "type": "string",
+          "format": "textarea",
+          "label": "نبذة",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "متجر ورد سعودي ينسّق الباقات يدوياً كل صباح ويوصلها في نفس اليوم.",
+            "en": "A Saudi florist arranging bouquets by hand each morning and delivering the same day."
+          }
+        },
+        {
+          "id": "payments",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 8,
+          "item_label": "وسيلة دفع",
+          "fields": [
+            {
+              "id": "payments.image",
+              "type": "string",
+              "format": "image",
+              "label": "أيقونة 64×64",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس: 64×64 بكسل، بصيغة PNG وخلفية شفافة.",
+              "value": ""
+            },
+            {
+              "id": "payments.label",
+              "type": "string",
+              "format": "text",
+              "label": "الاسم",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 20,
+              "value": {
+                "ar": "مدى",
+                "en": "mada"
+              }
+            }
+          ],
+          "value": [
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23fbf5f3%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2220%22%20width%3D%2240%22%20height%3D%2224%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%232b1d22%22%20stroke-width%3D%222.5%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2226%22%20width%3D%2240%22%20height%3D%226%22%20fill%3D%22%232b1d22%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "مدى",
+                "en": "mada"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23fbf5f3%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2218%22%20width%3D%2244%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%232b1d22%22%20stroke-width%3D%222.5%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2224%22%20width%3D%2210%22%20height%3D%228%22%20rx%3D%221%22%20fill%3D%22%23c2456b%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "بطاقة",
+                "en": "Card"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23fbf5f3%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2220%22%20width%3D%2236%22%20height%3D%2226%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%232b1d22%22%20stroke-width%3D%222.5%22%2F%3E%3Cpath%20d%3D%22M14%2028h36%22%20stroke%3D%22%232b1d22%22%20stroke-width%3D%222.5%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "محفظة",
+                "en": "Wallet"
+              }
+            },
+            {
+              "payments.image": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23fbf5f3%22%2F%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%232b1d22%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%23c2456b%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2232%22%20r%3D%224%22%20fill%3D%22%232b1d22%22%2F%3E%3C%2Fsvg%3E",
+              "payments.label": {
+                "ar": "تقسيط",
+                "en": "Split pay"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ft-cols",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "col1_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الأول",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "الباقات",
+            "en": "Bouquets"
+          }
+        },
+        {
+          "id": "col1",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "col1.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "صمّم باقتك",
+                "en": "Build a bouquet"
+              }
+            },
+            {
+              "id": "col1.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#builder"
+            }
+          ],
+          "value": [
+            {
+              "col1.label": {
+                "ar": "صمّم باقتك",
+                "en": "Build a bouquet"
+              },
+              "col1.url": "#builder"
+            },
+            {
+              "col1.label": {
+                "ar": "بطاقة الإهداء",
+                "en": "Gift card"
+              },
+              "col1.url": "#card"
+            },
+            {
+              "col1.label": {
+                "ar": "معاني الورد",
+                "en": "Meanings"
+              },
+              "col1.url": "#meaning"
+            },
+            {
+              "col1.label": {
+                "ar": "العناية",
+                "en": "Care"
+              },
+              "col1.url": "#care"
+            }
+          ]
+        },
+        {
+          "id": "col2_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الثاني",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "المساعدة",
+            "en": "Help"
+          }
+        },
+        {
+          "id": "col2",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "رابط",
+          "fields": [
+            {
+              "id": "col2.label",
+              "type": "string",
+              "format": "text",
+              "label": "النص",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 180,
+              "value": {
+                "ar": "الأسئلة",
+                "en": "Questions"
+              }
+            },
+            {
+              "id": "col2.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "#faq"
+            }
+          ],
+          "value": [
+            {
+              "col2.label": {
+                "ar": "الأسئلة",
+                "en": "Questions"
+              },
+              "col2.url": "#faq"
+            },
+            {
+              "col2.label": {
+                "ar": "مواعيد التوصيل",
+                "en": "Delivery times"
+              },
+              "col2.url": "#delivery"
+            },
+            {
+              "col2.label": {
+                "ar": "تواصل معنا",
+                "en": "Contact"
+              },
+              "col2.url": "#contact"
+            }
+          ]
+        },
+        {
+          "id": "col3_title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان العمود الثالث",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "تابعنا",
+            "en": "Follow us"
+          }
+        },
+        {
+          "id": "social",
+          "type": "collection",
+          "format": "collection",
+          "required": false,
+          "minLength": 0,
+          "maxLength": 6,
+          "item_label": "حساب",
+          "fields": [
+            {
+              "id": "social.network",
+              "type": "items",
+              "format": "dropdown-list",
+              "source": "Manual",
+              "label": "الأيقونة",
+              "icon": "sicon-list",
+              "required": false,
+              "description": "تظهر الأيقونة بجانب الرابط.",
+              "options": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                },
+                {
+                  "label": "سناب شات",
+                  "value": "snapchat",
+                  "key": "0d3ce2ba-a137-4bb8-a837-e59271ae484c"
+                },
+                {
+                  "label": "تيك توك",
+                  "value": "tiktok",
+                  "key": "aad894d3-f76f-4d33-94c4-fce5163a840d"
+                },
+                {
+                  "label": "واتساب",
+                  "value": "whatsapp",
+                  "key": "90ef9e9b-a1f6-4f3e-aa75-e6d20e943b9c"
+                },
+                {
+                  "label": "إكس",
+                  "value": "x",
+                  "key": "f642bbd6-1157-4eff-8aa0-f0a5c5563b7d"
+                },
+                {
+                  "label": "يوتيوب",
+                  "value": "youtube",
+                  "key": "e8009608-b507-4e20-8e77-fb61bcd0c0d0"
+                }
+              ],
+              "selected": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ],
+              "value": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ]
+            },
+            {
+              "id": "social.url",
+              "type": "string",
+              "format": "text",
+              "label": "الرابط",
+              "icon": "sicon-link",
+              "multilanguage": false,
+              "required": false,
+              "description": "رابط داخل الصفحة مثل #product، أو رابط كامل يبدأ بـ https.",
+              "minLength": 0,
+              "maxLength": 500,
+              "value": "https://instagram.com/"
+            }
+          ],
+          "value": [
+            {
+              "social.network": [
+                {
+                  "label": "إنستغرام",
+                  "value": "instagram",
+                  "key": "74be69b6-d80d-4b0c-9510-4e90436b0414"
+                }
+              ],
+              "social.url": "https://instagram.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "سناب شات",
+                  "value": "snapchat",
+                  "key": "0d3ce2ba-a137-4bb8-a837-e59271ae484c"
+                }
+              ],
+              "social.url": "https://snapchat.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "تيك توك",
+                  "value": "tiktok",
+                  "key": "aad894d3-f76f-4d33-94c4-fce5163a840d"
+                }
+              ],
+              "social.url": "https://tiktok.com/"
+            },
+            {
+              "social.network": [
+                {
+                  "label": "إكس",
+                  "value": "x",
+                  "key": "f642bbd6-1157-4eff-8aa0-f0a5c5563b7d"
+                }
+              ],
+              "social.url": "https://x.com/"
+            }
+          ]
+        },
+        {
+          "id": "copyright",
+          "type": "string",
+          "format": "text",
+          "label": "سطر الحقوق",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "© ٢٠٢٦ ورد. جميع الحقوق محفوظة.",
+            "en": "© 2026 Ward. All rights reserved."
+          }
+        },
+        {
+          "id": "legal",
+          "type": "string",
+          "format": "text",
+          "label": "السجل والرقم الضريبي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "س.ت ١٠١٠٠٠٠٠٠٠ — الرقم الضريبي ٣٠٠٠٠٠٠٠٠٠٠٠٠٠٣",
+            "en": "CR 1010000000 — VAT 300000000000003"
+          }
+        },
+        {
+          "id": "dock-line",
+          "type": "static",
+          "format": "line"
+        },
+        {
+          "id": "show_whatsapp",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر واتساب ثابت",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى ظاهراً أثناء تمرير الصفحة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "whatsapp_number",
+          "type": "string",
+          "format": "text",
+          "label": "رقم واتساب",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "بالصيغة الدولية بدون + أو مسافات.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "201153958512"
+        },
+        {
+          "id": "whatsapp_message",
+          "type": "string",
+          "format": "text",
+          "label": "رسالة واتساب الجاهزة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "مرحباً، عندي سؤال عن باقة",
+            "en": "Hello, I have a question about a bouquet"
+          }
+        },
+        {
+          "id": "whatsapp_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية زر واتساب",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#2f5d4e"
+        },
+        {
+          "id": "whatsapp_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون أيقونة واتساب",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#ffffff"
+        },
+        {
+          "id": "whatsapp_side",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "جهة زر واتساب",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "إذا اخترت الجهة نفسها لزر الرجوع، يُرفع واتساب فوقه حتى لا يتداخلا.",
+          "options": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "d8e57fbb-f16d-4163-9c6b-646751e235d3"
+            }
+          ],
+          "selected": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            }
+          ],
+          "value": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "6a58b149-7ded-44c8-ad82-9cdd60d4b22b"
+            }
+          ]
+        },
+        {
+          "id": "show_top",
+          "type": "boolean",
+          "format": "switch",
+          "label": "زر العودة للأعلى",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "يبقى ثابتاً أثناء التمرير، في الجهة المقابلة لواتساب.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "top_label",
+          "type": "string",
+          "format": "text",
+          "label": "نص زر العودة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 24,
+          "value": {
+            "ar": "العودة للأعلى",
+            "en": "Back to top"
+          }
+        },
+        {
+          "id": "top_bg",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "خلفية زر العودة",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#c2456b"
+        },
+        {
+          "id": "top_ink",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون زر العودة",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": "#ffffff"
+        },
+        {
+          "id": "top_side",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "جهة زر العودة",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "الافتراضي نهاية السطر، مقابل زر واتساب.",
+          "options": [
+            {
+              "label": "بداية السطر",
+              "value": "start",
+              "key": "8c19a465-06ad-4538-869f-489524b3b3b4"
+            },
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ],
+          "selected": [
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ],
+          "value": [
+            {
+              "label": "نهاية السطر",
+              "value": "end",
+              "key": "834b2584-a336-4a49-a887-1867029e1d28"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "1268dab8-6f70-4229-ab43-64fba528d047",
+      "image": ""
+    }
+  ]
+}
