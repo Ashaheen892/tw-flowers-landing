@@ -188,6 +188,19 @@ const components = [
     ],
   },
   {
+    title: "قصص الورد (ريلز)",
+    icon: "sicon-image",
+    name: "bloom-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["خلف الكواليس", "Behind the scenes"], title: ["شاهد كيف نجهّز باقتك", "Watch us make your bouquet"], text: ["اضغط على الدائرة لتشاهد القصة.", "Tap a circle to watch the story."],
+      items: [
+        ["https://videos.pexels.com/video-files/4269186/4269186-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4269186/pexels-photo-4269186.jpeg?auto=compress&cs=tinysrgb&w=600", ["التنسيق", "Arranging"], ["كل صباح · ورد طازج", "Every morning · fresh stems"], ["اطلب الباقة", "Order the bouquet"], "#builder"],
+        ["https://videos.pexels.com/video-files/4272377/4272377-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4272377/pexels-photo-4272377.jpeg?auto=compress&cs=tinysrgb&w=600", ["اختيار الورد", "Picking blooms"], ["من المزرعة إلى المحل", "From farm to shop"], ["صمّم باقتك", "Build yours"], "#builder"],
+        ["https://videos.pexels.com/video-files/4621363/4621363-sd_534_960_25fps.mp4", "https://images.pexels.com/videos/4621363/pexels-photo-4621363.jpeg?auto=compress&cs=tinysrgb&w=600", ["التغليف", "Wrapping"], ["ورق وشريط بلونك", "Paper and ribbon in your colour"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/5404960/5404960-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/5404960/pexels-photo-5404960.jpeg?auto=compress&cs=tinysrgb&w=600", ["التسليم", "Delivery"], ["لحظة الوصول", "The moment it arrives"], ["اختر الموعد", "Pick a slot"], "#delivery"],
+      ] }),
+  },
+  {
     title: "أسئلة الورد",
     icon: "sicon-help",
     name: "bloom-faq",
@@ -258,6 +271,13 @@ const components = [
     }),
   },
   {
+    title: "نافذة خصم الورد",
+    icon: "sicon-star",
+    name: "bloom-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["هدية منّا", "A gift from us"], title: ["خصم على أول باقة", "Off your first bouquet"], text: ["استخدم الكود عند الدفع، ونضيف بطاقة إهداء مكتوبة بخط اليد مجاناً.", "Use the code at checkout and we add a free handwritten card."], percent: ["١٥٪", "15%"], code: "WARD15", note: ["لأول طلب فقط، ولا يجمع مع عروض أخرى.", "First order only. Not combined with other offers."], button: ["اطلب الآن", "Order now"], image: IMG.round }),
+  },
+  {
     title: "فوتر الورد",
     icon: "sicon-store",
     name: "bloom-footer",
@@ -274,26 +294,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن باقة", "Hello, I have a question about a bouquet"],
       waBg: "#2f5d4e", waInk: "#ffffff", topBg: "#c2456b", topInk: "#ffffff",
     }),
-  },
-  {
-    title: "قصص الورد (ريلز)",
-    icon: "sicon-image",
-    name: "bloom-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["خلف الكواليس", "Behind the scenes"], title: ["شاهد كيف نجهّز باقتك", "Watch us make your bouquet"], text: ["اضغط على الدائرة لتشاهد القصة.", "Tap a circle to watch the story."],
-      items: [
-        ["https://videos.pexels.com/video-files/4269186/4269186-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4269186/pexels-photo-4269186.jpeg?auto=compress&cs=tinysrgb&w=600", ["التنسيق", "Arranging"], ["كل صباح · ورد طازج", "Every morning · fresh stems"], ["اطلب الباقة", "Order the bouquet"], "#builder"],
-        ["https://videos.pexels.com/video-files/4272377/4272377-sd_506_960_25fps.mp4", "https://images.pexels.com/videos/4272377/pexels-photo-4272377.jpeg?auto=compress&cs=tinysrgb&w=600", ["اختيار الورد", "Picking blooms"], ["من المزرعة إلى المحل", "From farm to shop"], ["صمّم باقتك", "Build yours"], "#builder"],
-        ["https://videos.pexels.com/video-files/4621363/4621363-sd_534_960_25fps.mp4", "https://images.pexels.com/videos/4621363/pexels-photo-4621363.jpeg?auto=compress&cs=tinysrgb&w=600", ["التغليف", "Wrapping"], ["ورق وشريط بلونك", "Paper and ribbon in your colour"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/5404960/5404960-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/5404960/pexels-photo-5404960.jpeg?auto=compress&cs=tinysrgb&w=600", ["التسليم", "Delivery"], ["لحظة الوصول", "The moment it arrives"], ["اختر الموعد", "Pick a slot"], "#delivery"],
-      ] }),
-  },
-  {
-    title: "نافذة خصم الورد",
-    icon: "sicon-star",
-    name: "bloom-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["هدية منّا", "A gift from us"], title: ["خصم على أول باقة", "Off your first bouquet"], text: ["استخدم الكود عند الدفع، ونضيف بطاقة إهداء مكتوبة بخط اليد مجاناً.", "Use the code at checkout and we add a free handwritten card."], percent: ["١٥٪", "15%"], code: "WARD15", note: ["لأول طلب فقط، ولا يجمع مع عروض أخرى.", "First order only. Not combined with other offers."], button: ["اطلب الآن", "Order now"], image: IMG.round }),
   },
 ];
 
