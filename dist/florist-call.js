@@ -102,9 +102,6 @@ const LIGHT = "--ink:#2b1d22; --ink-soft:#4a3a40; --muted:#8a7a7f; --line:#ecdfe
 html[data-lp-editing="0"] .fl-empty, html[data-lp-editing="0"] .fl-hint { display: none !important; }
 .fl-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.fl-host) { background: #fbf5f3; }
-html.fl-mode-light { ${LIGHT} }
-html.fl-mode-dark { ${DARK} }
-html.fl-mode-dark body:has(.fl-host) { background: #1b1418; }
 .component-card:has(> .fl-host:not(:empty)) { min-height: 0; }
 .fl-root {
   ${LIGHT}
@@ -113,13 +110,8 @@ html.fl-mode-dark body:has(.fl-host) { background: #1b1418; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--fl-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.fl-kit-font .fl-root { --display:'Ruwudu', serif; --sans:'Alexandria', system-ui, sans-serif; font-family: var(--sans); }
 .fl-root.fl-light { ${LIGHT} }
-.fl-root.fl-dark, html.fl-mode-dark .fl-root.fl-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.fl-mode-light) body:has(.fl-host) { background: #1b1418; }
-  html:not(.fl-mode-light) .fl-root.fl-auto { ${DARK} }
-}
+.fl-root.fl-dark { ${DARK} }
 .fl-root *, .fl-root *::before, .fl-root *::after { box-sizing: border-box; }
 .fl-root img { max-width: 100%; display: block; }
 .fl-root :where(a) { color: inherit; text-decoration: none; }

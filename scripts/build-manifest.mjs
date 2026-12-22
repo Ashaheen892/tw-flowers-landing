@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(30891127, 1200),
@@ -21,23 +21,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الورد",
-    icon: "sicon-store",
-    name: "bloom-bar",
-    props: { "min-height": "92px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 120×120 بكسل، مربعة. تُقص على شكل بتلة مائلة. تظهر بحجم ٣٠×٣٠ بكسل.",
-      bars: [
-        ["توصيل في نفس اليوم داخل المدينة", "Same-day delivery in the city", "image", "", IMG.thumb, "right"],
-        ["بطاقة إهداء مكتوبة بخط اليد مجاناً", "A free handwritten gift card", "icon", "sicon-star", "", "still"],
-        ["ورد يصل من المزرعة خلال ٤٨ ساعة", "Flowers from the farm within 48 hours", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["ورد", "Ward"], mark: ["باقات تُقال بها الكلمات", "bouquets that say it"],
-      links: [[["الباقات", "Bouquets"], "#builder"], [["البطاقة", "Card"], "#card"], [["التوصيل", "Delivery"], "#delivery"], [["المعاني", "Meanings"], "#meaning"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط رُوُدو للعناوين وألكسندريا للنص.",
-    }),
-  },
   {
     title: "واجهة الباقة",
     icon: "sicon-image",
@@ -277,30 +260,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["هدية منّا", "A gift from us"], title: ["خصم على أول باقة", "Off your first bouquet"], text: ["استخدم الكود عند الدفع، ونضيف بطاقة إهداء مكتوبة بخط اليد مجاناً.", "Use the code at checkout and we add a free handwritten card."], percent: ["١٥٪", "15%"], code: "WARD15", note: ["لأول طلب فقط، ولا يجمع مع عروض أخرى.", "First order only. Not combined with other offers."], button: ["اطلب الآن", "Order now"], image: IMG.round }),
   },
-  {
-    title: "فوتر الورد",
-    icon: "sicon-store",
-    name: "bloom-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["توصيل في نفس اليوم — بطاقة إهداء مجانية مع كل باقة", "Same-day delivery — a free card with every bouquet"],
-      brand: ["ورد", "Ward"], mark: ["باقات تُقال بها الكلمات", "bouquets that say it"],
-      about: ["متجر ورد سعودي ينسّق الباقات يدوياً كل صباح ويوصلها في نفس اليوم.", "A Saudi florist arranging bouquets by hand each morning and delivering the same day."],
-      payBg: "#fbf5f3", payInk: "#2b1d22", payAccent: "#c2456b",
-      col1Title: ["الباقات", "Bouquets"],
-      col1: [[["صمّم باقتك", "Build a bouquet"], "#builder"], [["بطاقة الإهداء", "Gift card"], "#card"], [["معاني الورد", "Meanings"], "#meaning"], [["العناية", "Care"], "#care"]],
-      col2: [[["الأسئلة", "Questions"], "#faq"], [["مواعيد التوصيل", "Delivery times"], "#delivery"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ ورد. جميع الحقوق محفوظة.", "© 2026 Ward. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن باقة", "Hello, I have a question about a bouquet"],
-      waBg: "#2f5d4e", waInk: "#ffffff", topBg: "#c2456b", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["petal-figures", "flower-farms", "bloom-partners", "florist-call", "bloom-offer", "bloom-footer"];
+const tail = ["petal-figures", "flower-farms", "bloom-partners", "florist-call", "bloom-offer"];
 const templates = [
-  { name: "ward", is_default: true, primary_color: "#c2456b", order: ["bloom-bar", "bloom-hero", "bouquet-builder", "card-note", "delivery-slot", "meaning-guide", "vase-life", "bloom-reviews", "bloom-reels", "bloom-faq", ...tail] },
-  { name: "baqa", is_default: false, primary_color: "#2f5d4e", order: ["bloom-bar", "bouquet-builder", "delivery-slot", "bloom-reviews", "card-note", "bloom-reels", "bloom-faq", ...tail] },
+  { name: "ward", is_default: true, primary_color: "#c2456b", order: ["bloom-hero", "bouquet-builder", "card-note", "delivery-slot", "meaning-guide", "vase-life", "bloom-reviews", "bloom-reels", "bloom-faq", ...tail] },
+  { name: "baqa", is_default: false, primary_color: "#2f5d4e", order: ["bloom-hero", "bouquet-builder", "delivery-slot", "bloom-reviews", "card-note", "bloom-reels", "bloom-faq", ...tail] },
 ];
 
 writeBundle({
