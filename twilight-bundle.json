@@ -3669,20 +3669,20 @@
         {
             "id": "0fb7c984-568a-46e1-9793-aef1ab2dc454",
             "path": "templates.ward",
-            "category_id": "",
+            "category_id": 915304371,
             "primary_color": "#c2456b",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/ward"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/ward",
+            "is_default": true
         },
         {
             "id": "a462d1a9-d632-4bb1-a2c3-7eb2623e3d58",
             "path": "templates.baqa",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#2f5d4e",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/baqa"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/baqa",
+            "is_default": false
         }
     ]
 }
