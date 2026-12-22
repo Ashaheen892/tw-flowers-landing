@@ -3671,18 +3671,18 @@
             "path": "templates.ward",
             "category_id": 915304371,
             "primary_color": "#c2456b",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/ward",
-            "is_default": true
+            "thumbnail": "templates-thumbs/0fb7c984-568a-46e1-9793-aef1ab2dc454.jpg",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/ward"
         },
         {
             "id": "a462d1a9-d632-4bb1-a2c3-7eb2623e3d58",
             "path": "templates.baqa",
             "category_id": 915304371,
             "primary_color": "#2f5d4e",
-            "thumbnail": null,
-            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/baqa",
-            "is_default": false
+            "thumbnail": "templates-thumbs/a462d1a9-d632-4bb1-a2c3-7eb2623e3d58.jpg",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/q17q96wbbflu/baqa"
         }
     ]
 }
